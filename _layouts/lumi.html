@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }}</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { font: 1rem/1.65 system-ui, sans-serif; margin: 0; }
+      header, main { max-width: 44rem; margin: auto; padding: 1rem 1.5rem; }
+      header { border-bottom: 1px solid GrayText; }
+      nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+      h1, h2 { line-height: 1.2; }
+      h2 { margin-top: 2rem; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Lumi">
+        <a href="/lumi/">Lumi</a>
+        <a href="/lumi/privacy/">Privacy policy</a>
+        <a href="/lumi/terms/">Terms of use</a>
+      </nav>
+    </header>
+    <main>
+      {{ content }}
+    </main>
+  </body>
+</html>
